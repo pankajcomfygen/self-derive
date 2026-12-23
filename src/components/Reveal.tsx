@@ -7,10 +7,14 @@ type Props = {
   className?: string;
   /** Stagger delay in ms. */
   delay?: number;
+  /** "up" fades and rises, "side" slides in, "clip" uncovers a photo from its bottom edge. */
+  variant?: "up" | "side" | "clip";
 };
 
+const VARIANTS = { up: "reveal", side: "reveal reveal-side", clip: "reveal-clip" };
+
 /** Fades/slides its children in once they scroll into view. Visible by default without JS. */
-export function Reveal({ children, className = "", delay = 0 }: Props) {
+export function Reveal({ children, className = "", delay = 0, variant = "up" }: Props) {
   const ref = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -34,7 +38,7 @@ export function Reveal({ children, className = "", delay = 0 }: Props) {
   }, []);
 
   return (
-    <div ref={ref} className={`reveal ${className}`} style={{ "--reveal-delay": `${delay}ms` } as CSSProperties}>
+    <div ref={ref} className={`${VARIANTS[variant]} ${className}`} style={{ "--reveal-delay": `${delay}ms` } as CSSProperties}>
       {children}
     </div>
   );

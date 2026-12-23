@@ -1,54 +1,33 @@
 import Image from "next/image";
-import { BookButton, FilterButton } from "@/components/BookButton";
 import { Icon } from "@/components/Icon";
 import { Reveal } from "@/components/Reveal";
-import { BtnArrow, Headline } from "@/components/SectionHead";
-import { site, telHref } from "@/lib/site";
+import { SectionHead } from "@/components/SectionHead";
+import { destinations, type DestinationKey } from "@/data/destinations";
 
-/** Dark "Drive Your Way, Your Freedom." band with category shortcuts as an editorial list. */
-export function Promo() {
-  const { promo } = site;
+const REASONS = [
+  { icon: "pin", title: "Close to where you land", text: "Our Nepali Farm office is on Haridwar Road, within easy reach of Jolly Grant Airport, Rishikesh and Haridwar." },
+  { icon: "tag", title: "Terms before you commit", text: "Rate, deposit, kilometre limit and any handover charge, explained before you confirm." },
+  { icon: "car", title: "Hatchback to seven-seater", text: "Match the car to your group, your bags and the road ahead." },
+  { icon: "phone", title: "Speak to a local team", text: "Call or message people who know the roads between Dehradun and the hills." },
+];
+
+export function Why() {
   return (
-    <section aria-labelledby="promo-title" className="py-3">
-      <div className="panel relative isolate overflow-hidden bg-navy-950 py-20 text-white sm:py-28 lg:py-32">
-        <Image src="/images/hero/hero-3.webp" alt="" fill sizes="100vw" className="-z-10 object-cover object-[70%_50%] opacity-40" />
-        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-navy-950 via-navy-950/88 to-navy-950/40" />
-        <div className="container-x grid gap-14 lg:grid-cols-[1.05fr_1fr] lg:items-center lg:gap-20">
+    <section aria-labelledby="why-title" className="py-3">
+      <div className="panel bg-white section-y">
+        <div className="container-x grid gap-12 lg:grid-cols-[1fr_1.4fr] lg:gap-20">
           <Reveal>
-            <p className="eyebrow-dark">{promo.eyebrow}</p>
-            <h2 id="promo-title" className="mt-6 font-display text-5xl leading-[0.95] font-semibold tracking-[-0.04em] sm:text-7xl lg:text-[5.5rem]">
-              {promo.title}
-              <br />
-              <span className="accent text-gold-400">{promo.highlight}</span>
+            <h2 id="why-title" className="h2">
+              Why choose us for your <span className="accent text-flame-700">hill trip</span>
             </h2>
-            <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/75">{promo.text}</p>
-            <div className="mt-9 flex flex-wrap gap-3">
-              <BookButton className="btn-gold">
-                {site.hero.primaryCta}
-                <BtnArrow />
-              </BookButton>
-              <a href={telHref} className="btn-ghost-light">
-                <Icon name="phone" className="size-4" /> Call {site.brand.phoneShort}
-              </a>
-            </div>
+            <p className="lead mt-5">You want a clear answer, a suitable car and a smooth start. That is what we work on.</p>
           </Reveal>
-          <ul className="border-b border-white/15">
-            {promo.categories.map((c, i) => (
-              <li key={c.name} className="border-t border-white/15">
-                <Reveal delay={i * 90}>
-                  <FilterButton filter={c.filter} label={`${site.ui.viewCars}: ${c.name}`} className="group flex w-full items-center gap-5 py-6 text-left sm:gap-8 sm:py-7">
-                    <span className="w-6 text-xs font-semibold text-white/45 tabular-nums">{String(i + 1).padStart(2, "0")}</span>
-                    <span className="min-w-0 flex-1">
-                      <span className="block font-display text-2xl leading-tight font-semibold tracking-[-0.03em] transition duration-500 ease-snappy group-hover:translate-x-2 group-hover:text-gold-300 sm:text-[2.25rem]">
-                        {c.name}
-                      </span>
-                      <span className="mt-1 block text-sm text-white/60 transition duration-500 ease-snappy group-hover:translate-x-2">{c.cars}</span>
-                    </span>
-                    <span className="icon-btn size-12 ring-1 ring-white/20 group-hover:-rotate-45 group-hover:bg-gold-500 group-hover:text-navy-950 group-hover:ring-gold-500">
-                      <Icon name="arrow" className="size-5" />
-                    </span>
-                  </FilterButton>
-                </Reveal>
+          <ul data-stagger className="grid gap-x-10 sm:grid-cols-2">
+            {REASONS.map((r) => (
+              <li key={r.title} className="border-t border-line py-7">
+                <Icon name={r.icon} className="size-7 text-flame-700" />
+                <h3 className="mt-4 font-display text-xl font-semibold tracking-[-0.02em] text-navy-950">{r.title}</h3>
+                <p className="mt-2 leading-relaxed text-muted">{r.text}</p>
               </li>
             ))}
           </ul>
@@ -58,47 +37,31 @@ export function Promo() {
   );
 }
 
-/** "Why Choose King Self Drive?" — bento grid: a dark headline tile with stats plus four feature tiles. */
-export function Features() {
-  const { features, about } = site;
-  const stats = [...about.stats, ...site.ui.featureStats];
+/** Destination cards: a swipeable row on phones, a mosaic on larger screens. */
+export function Destinations({ title, accent, text, keys }: { title: string; accent?: string; text: string; keys: DestinationKey[] }) {
   return (
-    <section id="why" aria-labelledby="why-title" className="section-y">
-      <div className="container-x grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        <Reveal className="sm:col-span-2 lg:row-span-2">
-          <div className="relative isolate flex h-full flex-col overflow-hidden rounded-[2rem] bg-navy-950 p-8 text-white sm:p-10 lg:p-12">
-            <span aria-hidden="true" className="absolute -top-24 -right-24 -z-10 size-80 rounded-full bg-navy-600/40 blur-3xl" />
-            <p className="eyebrow-dark">{features.eyebrow}</p>
-            <h2 id="why-title" className="h2 mt-5 text-white">
-              <Headline text={features.title} accent={features.accent} accentClassName="text-gold-400" />
-            </h2>
-            <p className="mt-5 max-w-md leading-relaxed text-white/70 sm:text-lg">{features.text}</p>
-            <dl className="mt-auto grid grid-cols-2 gap-x-6 gap-y-8 pt-14">
-              {stats.map((s) => (
-                <div key={s.label} className="flex flex-col-reverse border-t border-white/15 pt-5">
-                  <dt className="mt-1 text-sm text-white/60">{s.label}</dt>
-                  <dd className="font-display text-4xl font-semibold tracking-[-0.035em] sm:text-5xl">{s.value}</dd>
+    <section className="section-y overflow-hidden">
+      <div className="container-x">
+        <SectionHead title={title} accent={accent} text={text} />
+        <ul className="no-scrollbar -mx-5 mt-10 flex snap-x snap-mandatory scroll-px-5 gap-3 overflow-x-auto px-5 sm:mx-0 sm:grid sm:auto-rows-[17rem] sm:grid-cols-2 sm:gap-4 sm:overflow-visible sm:px-0 lg:mt-14 lg:grid-cols-4">
+          {keys.map((k, i) => {
+            const d = destinations[k];
+            // Wide tiles sit where they fill the four-column grid without leaving gaps.
+            const wide = keys.length % 4 === 2 && (i === 0 || i === keys.length - 1);
+            return (
+              <li key={k} className={`group relative isolate flex min-h-[21rem] w-[74vw] shrink-0 snap-start overflow-hidden rounded-[1.75rem] bg-navy-950 sm:min-h-0 sm:w-auto ${wide ? "lg:col-span-2" : ""}`}>
+                <Image src={d.image} alt={d.alt} fill sizes={wide ? "(min-width: 1024px) 45vw, 74vw" : "(min-width: 1024px) 22vw, (min-width: 640px) 45vw, 74vw"} className="-z-10 object-cover transition-transform duration-700 ease-snappy group-hover:scale-105" />
+                <span aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-t from-navy-950/95 via-navy-950/50 to-navy-950/5" />
+                <div className="mt-auto p-5 text-white">
+                  <h3 className="font-display text-2xl font-semibold tracking-[-0.025em]">{d.name}</h3>
+                  <p className="text-sm font-semibold text-flame-300">{d.distance}</p>
+                  <p className="mt-2 text-[15px] leading-snug text-white/90">{d.text}</p>
                 </div>
-              ))}
-            </dl>
-          </div>
-        </Reveal>
-        {features.items.map((f, i) => (
-          <Reveal key={f.title} delay={(i % 2) * 90} className="h-full">
-            <div className="group flex h-full flex-col rounded-[2rem] bg-white p-7 ring-1 ring-line transition duration-300 hover:-translate-y-1 hover:shadow-lift sm:p-8">
-              <div className="flex items-center justify-between">
-                <span className="grid size-12 place-items-center rounded-2xl bg-paper text-navy-950 transition duration-300 group-hover:bg-gold-500">
-                  <Icon name={f.icon} className="size-6" />
-                </span>
-                <span className="font-display text-sm font-semibold text-muted tabular-nums" aria-hidden="true">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
-              </div>
-              <h3 className="mt-10 font-display text-xl leading-tight font-semibold tracking-[-0.025em] text-navy-950 sm:text-2xl">{f.title}</h3>
-              <p className="mt-2 leading-relaxed text-muted">{f.text}</p>
-            </div>
-          </Reveal>
-        ))}
+              </li>
+            );
+          })}
+        </ul>
+        <p className="mt-5 text-sm text-muted">Road distances are from Dehradun Airport and approximate. Hill routes and seasons change, so confirm your route with us when you enquire.</p>
       </div>
     </section>
   );

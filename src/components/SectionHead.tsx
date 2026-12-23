@@ -46,7 +46,7 @@ export function SectionHead({ id, eyebrow, title, accent, text, aside, dark = fa
       <Reveal className={wide ? "max-w-5xl" : "max-w-3xl"}>
         {eyebrow && <p className={dark ? "eyebrow-dark" : "eyebrow"}>{eyebrow}</p>}
         <h2 id={id} className={`h2 ${eyebrow ? "mt-5" : ""} ${dark ? "text-white" : ""} ${titleClassName}`}>
-          <Headline text={title} accent={accent} accentClassName={dark ? "text-gold-400" : ""} />
+          <Headline text={title} accent={accent} accentClassName={dark ? "text-flame-400" : ""} />
         </h2>
         {text && <p className={`mt-5 max-w-2xl text-base leading-relaxed sm:text-lg ${dark ? "text-white/75" : "text-muted"}`}>{text}</p>}
       </Reveal>

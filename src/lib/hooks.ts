@@ -1,15 +1,11 @@
 import { useSyncExternalStore } from "react";
+import { todayInIndia } from "@/lib/enquiry";
 
 const noopSubscribe = () => () => {};
 
-function todayISO() {
-  const d = new Date();
-  return new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
-}
-
-/** Today's date (YYYY-MM-DD, local time) on the client; undefined during prerender. */
+/** Today's date in India (YYYY-MM-DD) on the client; undefined during prerender. */
 export function useToday() {
-  return useSyncExternalStore(noopSubscribe, todayISO, () => undefined);
+  return useSyncExternalStore(noopSubscribe, todayInIndia, () => undefined);
 }
 
 const REDUCED = "(prefers-reduced-motion: reduce)";

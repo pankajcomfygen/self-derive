@@ -1,68 +1,73 @@
 import { BookingForm } from "@/components/BookingForm";
 import { Icon } from "@/components/Icon";
 import { Reveal } from "@/components/Reveal";
-import { Headline } from "@/components/SectionHead";
-import { mailHref, site, telHref, waHref } from "@/lib/site";
+import type { Enquiry } from "@/lib/enquiry";
+import { addressLine, brand, directionsHref, mailHref, mapEmbedSrc, telHref, waHref } from "@/lib/site";
 
-export function Booking() {
-  const { booking, brand } = site;
-  const contacts = [
-    { icon: "phone", label: "Call us", value: brand.phoneDisplay, href: telHref },
-    { icon: "whatsapp", label: "WhatsApp", value: "Chat with our team", href: waHref(site.ui.whatsappGreeting), external: true },
-    { icon: "mail", label: "Email", value: brand.email, href: mailHref },
-  ];
+const CONTACTS = [
+  { icon: "phone", label: "Call", value: brand.phoneDisplay, href: telHref },
+  { icon: "whatsapp", label: "WhatsApp", value: brand.phoneDisplay, href: waHref() },
+  { icon: "mail", label: "Email", value: brand.email, href: mailHref },
+];
+
+/** Enquiry form with direct contact details beside it. */
+export function Booking({ title = "Tell us about your trip", text = "Send your dates and we will come back with a car, a rate and a handover plan.", prefill }: { title?: string; text?: string; prefill?: Partial<Enquiry> }) {
   return (
     <section id="booking" aria-labelledby="booking-title" className="py-3">
-      <div className="panel relative isolate overflow-hidden bg-navy-950 py-20 text-white sm:py-28 lg:py-32">
-        <span aria-hidden="true" className="absolute -top-48 -left-40 -z-10 size-[36rem] rounded-full bg-navy-600/35 blur-3xl" />
-        <span aria-hidden="true" className="absolute -right-24 -bottom-56 -z-10 size-[30rem] rounded-full bg-navy-600/40 blur-3xl" />
-        <div className="container-x grid gap-14 lg:grid-cols-[1fr_1.1fr] lg:gap-20">
-          <Reveal>
-            <p className="eyebrow-dark">{booking.eyebrow}</p>
-            <h2 id="booking-title" className="h2 mt-5 text-white lg:text-7xl">
-              <Headline text={booking.title} accent={booking.accent} accentClassName="text-gold-400" />
-            </h2>
-            <p className="mt-5 max-w-lg text-lg leading-relaxed text-white/75">{booking.text}</p>
-
-            <ul className="mt-12 grid grid-cols-2 gap-x-6 gap-y-9">
-              {booking.stats.map((s) => (
-                <li key={s.title} className="border-t border-white/15 pt-5">
-                  <p className="font-display text-4xl font-semibold tracking-[-0.035em] text-gold-400">{s.value}</p>
-                  <p className="mt-2 font-semibold">{s.title}</p>
-                  <p className="mt-1 text-sm leading-relaxed text-white/60">{s.text}</p>
-                </li>
-              ))}
-            </ul>
-
-            <ul className="mt-12 divide-y divide-white/10 overflow-hidden rounded-[1.5rem] bg-white/[0.04] ring-1 ring-white/10">
-              {contacts.map((c) => (
-                <li key={c.label}>
-                  <a
-                    href={c.href}
-                    {...(c.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                    className="group flex min-h-16 items-center gap-4 px-4 py-3 transition hover:bg-white/[0.05]"
-                  >
-                    <span className="grid size-11 shrink-0 place-items-center rounded-full bg-gold-500 text-navy-950">
-                      <Icon name={c.icon} className="size-5" />
-                    </span>
+      <div className="panel relative overflow-hidden bg-navy-950 section-y text-white">
+        <div className="container-x grid gap-12 lg:grid-cols-[1fr_1.15fr] lg:gap-20">
+          <Reveal className="min-w-0">
+            <h2 id="booking-title" className="h2 text-white">{title}</h2>
+            <p className="mt-5 max-w-lg text-lg leading-relaxed text-white/80">{text}</p>
+            <ul className="mt-10 border-t border-white/15">
+              {CONTACTS.map((c) => (
+                <li key={c.label} className="border-b border-white/15">
+                  <a href={c.href} {...(c.icon === "whatsapp" ? { target: "_blank", rel: "noopener noreferrer" } : {})} className="group flex min-h-18 items-center gap-4 py-3">
+                    <Icon name={c.icon} className="size-6 text-flame-400" />
                     <span className="min-w-0">
-                      <span className="block text-sm text-white/60">{c.label}</span>
-                      <span className="block truncate font-semibold">{c.value}</span>
+                      <span className="block text-sm text-white/70">{c.label}</span>
+                      <span className="block truncate text-lg font-semibold">{c.value}</span>
                     </span>
-                    <Icon name="arrowUpRight" className="ml-auto size-5 text-white/35 transition group-hover:text-gold-400" />
+                    <Icon name="arrow" className="ml-auto size-5 text-white/60 transition-transform group-hover:translate-x-1 group-hover:text-flame-400" />
                   </a>
                 </li>
               ))}
             </ul>
+            <p className="mt-6 leading-relaxed text-white/80">
+              {brand.hours.days}, {brand.hours.time}. {brand.hours.note}
+            </p>
           </Reveal>
-
-          <Reveal delay={120}>
-            <div className="rounded-[2rem] bg-white p-6 text-ink shadow-lift sm:p-9">
-              <h3 className="font-display text-2xl leading-tight font-semibold tracking-[-0.025em] text-navy-950 sm:text-[2rem]">{booking.formTitle}</h3>
-              <p className="mt-2 mb-8 text-muted">{booking.formText}</p>
-              <BookingForm />
+          <Reveal delay={120} variant="side" className="min-w-0">
+            <div className="relative rounded-[1.75rem] bg-white p-5 text-ink shadow-lift sm:p-8">
+              <BookingForm prefill={prefill} />
             </div>
           </Reveal>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/** Interactive map of the office, with directions and travel context. */
+export function OfficeMap() {
+  return (
+    <section aria-labelledby="map-title" className="section-y">
+      <div className="container-x grid gap-8 lg:grid-cols-[1fr_1.5fr] lg:items-stretch lg:gap-16">
+        <Reveal>
+          <h2 id="map-title" className="h2 lg:text-5xl">Find us at Nepali Farm</h2>
+          <address className="mt-5 text-lg leading-relaxed text-navy-900 not-italic">{addressLine}</address>
+          <p className="mt-4 leading-relaxed text-muted">We are on Haridwar Road between Rishikesh and Haridwar, south of Dehradun Airport. This is our office, not an airport counter, so please agree a meeting point before you travel.</p>
+          <div className="mt-7 flex flex-wrap gap-3">
+            <a href={directionsHref} target="_blank" rel="noopener noreferrer" className="btn-flame">
+              <Icon name="route" /> Get directions
+            </a>
+            <a href={brand.profileUrl} target="_blank" rel="noopener noreferrer" className="btn-outline">
+              Open in Google Maps
+            </a>
+          </div>
+        </Reveal>
+        <div className="relative min-h-[22rem] overflow-hidden rounded-[2rem] bg-sand ring-1 ring-line lg:min-h-[28rem]">
+          <iframe src={mapEmbedSrc} title="Map showing our office at Nepali Farm, Rishikesh" loading="lazy" referrerPolicy="no-referrer-when-downgrade" className="absolute inset-0 size-full border-0" allowFullScreen />
         </div>
       </div>
     </section>

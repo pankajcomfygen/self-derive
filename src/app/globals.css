@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 /* ---------------------------------------------------------------
-   Design tokens — King Self Drive (navy + royal gold from the logo)
-   Editorial look: warm paper background, inset rounded panels,
+   Design tokens — navy and orange sampled from the King Self Drive logo
+   Editorial look: light neutral background, inset rounded panels,
    grotesk display headlines with a serif-italic accent phrase.
 ---------------------------------------------------------------- */
 @theme {
@@ -10,32 +10,32 @@
   --font-display: var(--font-bricolage), var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
   --font-serif: var(--font-instrument), ui-serif, Georgia, "Times New Roman", serif;
 
-  --color-navy-950: #00112b;
-  --color-navy-900: #011e48;
-  --color-navy-800: #0a2b5e;
-  --color-navy-700: #153a77;
-  --color-navy-600: #234f97;
-  --color-navy-200: #c9d5ea;
-  --color-navy-100: #e4eaf5;
-  --color-navy-50: #f3f6fb;
+  --color-navy-950: #0c1a26;
+  --color-navy-900: #12222f;
+  --color-navy-800: #1b3142;
+  --color-navy-700: #274459;
+  --color-navy-600: #3a5f7a;
+  --color-navy-200: #cbd6de;
+  --color-navy-100: #e5ebef;
+  --color-navy-50: #f3f6f8;
 
-  --color-gold-300: #ffd76a;
-  --color-gold-400: #ffc72e;
-  --color-gold-500: #f5b000;
-  --color-gold-600: #d69600;
-  --color-gold-700: #8a5f00;
-  --color-gold-50: #fff8e6;
+  --color-flame-300: #ffb27a;
+  --color-flame-400: #ff8a33;
+  --color-flame-500: #f26500;
+  --color-flame-600: #d95800;
+  --color-flame-700: #a84300;
+  --color-flame-50: #fff3ea;
 
-  --color-paper: #f6f4ef;
-  --color-sand: #ece8df;
-  --color-ink: #0b1220;
-  --color-muted: #586174;
-  --color-line: #e4e0d6;
+  --color-paper: #f5f6f5;
+  --color-sand: #e8ebea;
+  --color-ink: #0f1b26;
+  --color-muted: #53616d;
+  --color-line: #dde2e1;
   --color-wa: #25d366;
-  --color-wa-dark: #128c4b;
+  --color-wa-dark: #0b6e3a;
 
-  --shadow-soft: 0 1px 2px rgb(1 30 72 / 0.04), 0 12px 32px -16px rgb(1 30 72 / 0.18);
-  --shadow-lift: 0 2px 6px rgb(1 30 72 / 0.05), 0 30px 60px -24px rgb(1 30 72 / 0.35);
+  --shadow-soft: 0 1px 2px rgb(12 26 38 / 0.04), 0 12px 32px -16px rgb(12 26 38 / 0.18);
+  --shadow-lift: 0 2px 6px rgb(12 26 38 / 0.05), 0 30px 60px -24px rgb(12 26 38 / 0.35);
 
   --ease-snappy: cubic-bezier(0.16, 1, 0.3, 1);
 
@@ -55,6 +55,11 @@
   from { transform: scaleX(0); }
   to { transform: scaleX(1); }
 }
+/* Headline lines rise out of a mask. */
+@keyframes line-up {
+  from { transform: translateY(105%); }
+  to { transform: none; }
+}
 @keyframes modal-in {
   from { opacity: 0; transform: translateY(16px) scale(0.98); }
   to { opacity: 1; transform: none; }
@@ -70,6 +75,7 @@
     -webkit-text-size-adjust: 100%;
   }
   body {
+    overflow-x: clip;
     background: var(--color-paper);
     color: var(--color-ink);
     font-family: var(--font-sans);
@@ -77,11 +83,11 @@
     text-rendering: optimizeLegibility;
   }
   ::selection {
-    background: var(--color-gold-400);
+    background: var(--color-flame-400);
     color: var(--color-navy-950);
   }
   :focus-visible {
-    outline: 2px solid var(--color-gold-500);
+    outline: 2px solid var(--color-flame-500);
     outline-offset: 2px;
   }
   button,
@@ -120,7 +126,7 @@
     width: 0.4rem;
     height: 0.4rem;
     border-radius: 9999px;
-    background: var(--color-gold-500);
+    background: var(--color-flame-500);
   }
 }
 @utility eyebrow-dark {
@@ -131,7 +137,7 @@
     width: 0.4rem;
     height: 0.4rem;
     border-radius: 9999px;
-    background: var(--color-gold-400);
+    background: var(--color-flame-400);
   }
 }
 @utility h2 {
@@ -155,17 +161,17 @@
 @utility btn {
   @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 text-[15px] font-semibold whitespace-nowrap transition duration-300 ease-out select-none active:scale-[0.98] disabled:pointer-events-none disabled:opacity-60;
 }
-@utility btn-gold {
-  @apply btn bg-gold-500 text-navy-950 hover:bg-gold-400;
+@utility btn-flame {
+  @apply btn bg-flame-500 text-navy-950 hover:bg-flame-400;
   & > .btn-arrow {
     background: var(--color-navy-950);
-    color: var(--color-gold-300);
+    color: var(--color-flame-300);
   }
 }
 @utility btn-navy {
   @apply btn bg-navy-950 text-white hover:bg-navy-800;
   & > .btn-arrow {
-    background: var(--color-gold-500);
+    background: var(--color-flame-500);
     color: var(--color-navy-950);
   }
 }
@@ -208,7 +214,7 @@
 }
 @utility select-chevron {
   appearance: none;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23011e48' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2312222f' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: right center;
   background-size: 16px;
@@ -241,6 +247,45 @@
     opacity: 1;
     transform: none;
   }
+  /* Photos are uncovered from the bottom edge instead of fading. The wrapper stays unclipped so it can be observed. */
+  .js .reveal-clip > * {
+    clip-path: inset(100% 0 0 0 round 2rem);
+    transition: clip-path 1.1s var(--ease-snappy);
+  }
+  .js .reveal-clip.is-visible > * {
+    clip-path: inset(0 0 0 0 round 2rem);
+  }
+  /* Large screens only: on phones a sideways offset would stick out past the edge. */
+  @media (width >= 64rem) {
+    .js .reveal-side:not(.is-visible) {
+      transform: translateX(32px);
+    }
+  }
+  .line-mask {
+    display: block;
+    overflow: hidden;
+    padding-block: 0.08em 0.14em;
+    margin-block: -0.08em -0.14em;
+  }
+  .line-mask > span {
+    display: block;
+    animation: line-up 0.9s var(--ease-snappy) both;
+    animation-delay: var(--line-delay, 0ms);
+  }
+}
+
+/* ---------------------------------------------------------------
+   Page transitions (React <ViewTransition>)
+---------------------------------------------------------------- */
+::view-transition-old(.page) {
+  animation-duration: 140ms;
+}
+::view-transition-new(.page) {
+  animation-duration: 320ms;
+}
+::view-transition-group(.morph) {
+  animation-duration: 420ms;
+  animation-timing-function: var(--ease-snappy);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -257,5 +302,13 @@
   .js .reveal {
     opacity: 1;
     transform: none;
+  }
+  .js .reveal-clip > * {
+    clip-path: none;
+  }
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
   }
 }

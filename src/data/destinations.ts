@@ -1,0 +1,16 @@
+export type Destination = { name: string; image: string; alt: string; distance: string; text: string; tip: string };
+
+/** Distances are approximate road distances from Dehradun Airport. */
+export const destinations = {
+  rishikesh: { name: "Rishikesh", image: "/images/places/rishikesh.webp", alt: "Lakshman Jhula suspension bridge over the Ganga in Rishikesh at sunset", distance: "about 20 km", text: "Ghats, cafés and the evening aarti beside the Ganga.", tip: "Park once and explore the ghat side on foot." },
+  haridwar: { name: "Haridwar", image: "/images/places/haridwar.webp", alt: "Temples and pilgrims at Har Ki Pauri ghat in Haridwar", distance: "about 35 km", text: "Har Ki Pauri and the Ganga aarti at dusk.", tip: "Arrive well before the aarti, as nearby parking fills early." },
+  mussoorie: { name: "Mussoorie", image: "/images/places/mussoorie.webp", alt: "Mussoorie hill town and layered ridges at dawn", distance: "about 60 km", text: "Ridge views, pine air and a steady climb from Dehradun.", tip: "Start early on weekends to avoid the uphill queue." },
+  devprayag: { name: "Devprayag", image: "/images/places/devprayag.webp", alt: "The Alaknanda and Bhagirathi rivers meeting at Devprayag to form the Ganga", distance: "about 90 km", text: "Where the Alaknanda and Bhagirathi meet to form the Ganga.", tip: "It works well as a day drive from Rishikesh." },
+  chopta: { name: "Chopta", image: "/images/places/chopta.webp", alt: "Stone hut on the Tungnath trail above Chopta with Himalayan ridges behind", distance: "about 200 km", text: "Alpine meadows and the start of the Tungnath trek.", tip: "Expect snow in winter. Check the road before you go." },
+  corbett: { name: "Jim Corbett", image: "/images/places/corbett.webp", alt: "Safari jeep on a sal forest track in Jhirna zone, Jim Corbett National Park", distance: "about 200 km", text: "Sal forests, river beds and early morning safaris.", tip: "Safaris use registered park vehicles, so book a permit separately." },
+  nainital: { name: "Nainital", image: "/images/places/nainital.webp", alt: "Rowing boats moored on Naini Lake in Nainital with hills behind", distance: "about 290 km", text: "Boats on Naini Lake below wooded hills.", tip: "Allow a full day for the drive, with a break on the way." },
+  auli: { name: "Auli", image: "/images/places/auli.webp", alt: "Snow-covered Himalayan peaks seen from Auli", distance: "about 280 km", text: "Snow slopes and wide Himalayan views above Joshimath.", tip: "Break the journey overnight. Winter roads can be icy." },
+  kedarnath: { name: "Kedarnath route", image: "/images/places/kedarnath.webp", alt: "Kedarnath Temple with green slopes and snow peaks behind", distance: "about 230 km to Sonprayag", text: "Drive as far as Sonprayag, then go on by local shuttle and trek.", tip: "Yatra registration is required, and the temple opens seasonally." },
+  badrinath: { name: "Badrinath", image: "/images/places/badrinath.webp", alt: "The colourful facade of Badrinath Temple below green mountains", distance: "about 310 km", text: "A long mountain drive up the Alaknanda valley.", tip: "Yatra registration is required. Plan at least one night on the way." },
+} satisfies Record<string, Destination>;
+export type DestinationKey = keyof typeof destinations;

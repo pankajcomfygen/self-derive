@@ -1,37 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Dehradun Airport Self Drive
 
-## Getting Started
-
-First, run the development server:
+Next.js website for self drive car rental near Dehradun Airport and Rishikesh.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev      # http://localhost:3000
+npm run build && npm start
+npm run lint
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Where to edit
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| What | File |
+|---|---|
+| Phone, address, hours, menu | `src/lib/site.ts` |
+| Cars, rates, deposits | `src/data/cars.ts` (`null` shows "on enquiry") |
+| Page titles and descriptions | `src/data/pages.ts` |
+| FAQs, destinations, blog posts, reviews | `src/data/` |
+| Photo credits | `src/data/image-credits.json` (required by the photo licences) |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Going live
 
-## Learn More
+Copy `.env.example` to `.env.local`, or set the same variables at your host. The site stays noindex until `NEXT_PUBLIC_ALLOW_INDEXING=true`.
+Work through [docs/SEO_CHECKLIST.md](docs/SEO_CHECKLIST.md) first. It lists what the owner must approve.
 
-To learn more about Next.js, take a look at the following resources:
+## Enquiries
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# self-derive
+The form opens WhatsApp with the details filled in. To receive enquiries directly as well, set `ENQUIRY_WEBHOOK_URL` and `NEXT_PUBLIC_ENQUIRY_API=true`.
