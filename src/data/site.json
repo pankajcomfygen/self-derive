@@ -1,0 +1,1234 @@
+{
+  "brand": {
+    "name": "King Self Drive",
+    "tagline": "Drive Like A King",
+    "logo": "/images/brand/logo.webp",
+    "logoLight": "/images/brand/logo-light.webp",
+    "phone": "+919350504747",
+    "phoneDisplay": "+91 93505 04747",
+    "phoneShort": "93505 04747",
+    "whatsapp": "919350504747",
+    "email": "info@kingselfdrive.com",
+    "address": "King Self Drive Cars, PN 04, Near Sky Heaven, High Tension Rd, Amrit Nagar, Mansarovar, Jaipur, Rajasthan 302020",
+    "addressShort": "Mansarovar, Jaipur",
+    "liveSite": "https://www.kingselfdrive.com",
+    "socials": [
+      {
+        "name": "Facebook",
+        "icon": "facebook",
+        "href": "https://www.facebook.com/kingselfdrive"
+      },
+      {
+        "name": "Instagram",
+        "icon": "instagram",
+        "href": "https://www.instagram.com/kingselfdrive"
+      },
+      {
+        "name": "LinkedIn",
+        "icon": "linkedin",
+        "href": "https://www.linkedin.com/company/king-selfdrive/"
+      },
+      {
+        "name": "YouTube",
+        "icon": "youtube",
+        "href": "https://www.youtube.com/@KingSelfdrive"
+      }
+    ]
+  },
+  "seo": {
+    "title": "Self Drive Car Rental in Jaipur from ₹2,500/Day | King Self Drive",
+    "description": "Self drive car rental in Jaipur without driver. Rent hatchbacks, sedans, SUVs and luxury cars from ₹2,500 a day. Book by call or WhatsApp: 93505 04747."
+  },
+  "topbar": {
+    "messages": [
+      "King Self Drive Car Rental: Drive Your Way, Your Journey, Your Freedom",
+      "Affordable Self Drive Cars",
+      "Clean & Well-Maintained Vehicles",
+      "Easy Booking",
+      "King Self Drive: Reliable Cars for Every Journey"
+    ]
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "href": "#top"
+    },
+    {
+      "label": "About Us",
+      "href": "#about"
+    },
+    {
+      "label": "Explore Fleets",
+      "href": "#fleet"
+    },
+    {
+      "label": "Why Trust Us",
+      "href": "#why"
+    },
+    {
+      "label": "FAQ",
+      "href": "#faq"
+    },
+    {
+      "label": "Blogs",
+      "href": "#blogs"
+    },
+    {
+      "label": "Contact",
+      "href": "#booking"
+    }
+  ],
+  "navCta": "Reserve Your Car",
+  "hero": {
+    "slides": [
+      {
+        "eyebrow": "Mansarovar, Jaipur",
+        "title": "Self Drive Car Rental",
+        "highlight": "in Jaipur",
+        "text": "Rent a self drive car in Jaipur without driver. Choose hatchbacks, sedans, SUVs or luxury cars from ₹2,500 a day for city rides, airport runs, weekend trips and outstation journeys across Rajasthan.",
+        "image": "/images/hero/hero-1.webp",
+        "mobileImage": "/images/hero/hero-1-mobile.webp",
+        "alt": "Self drive SUV on a scenic Rajasthan highway at sunset"
+      },
+      {
+        "eyebrow": "Outstation Trips",
+        "title": "Self Drive Cars for",
+        "highlight": "Outstation Trips",
+        "text": "Drive from Jaipur to Udaipur, Jodhpur, Agra or Delhi at your own pace. Our self drive cars are clean, serviced and ready for long highway trips.",
+        "image": "/images/hero/hero-2.webp",
+        "mobileImage": "/images/hero/hero-2-mobile.webp",
+        "alt": "Self drive hatchback on an open highway"
+      },
+      {
+        "eyebrow": "Budget to Luxury",
+        "title": "Luxury & Budget",
+        "highlight": "Self Drive Cars",
+        "text": "From a Maruti Swift at ₹2,500 a day to a Fortuner or Mercedes GLA, rent the self drive car that suits your trip, with clear pricing and quick booking.",
+        "image": "/images/hero/hero-3.webp",
+        "mobileImage": "/images/hero/hero-3-mobile.webp",
+        "alt": "Self drive family car on a mountain road"
+      }
+    ],
+    "primaryCta": "Book Self Drive Car",
+    "secondaryCta": "Contact Us",
+    "trust": [
+      {
+        "value": "5.0",
+        "label": "Google rating"
+      },
+      {
+        "value": "₹2,500",
+        "label": "Starting per day"
+      },
+      {
+        "value": "100+",
+        "label": "Satisfied clients"
+      }
+    ]
+  },
+  "availability": {
+    "title": "Check Availability",
+    "text": "Share your dates and we confirm the car and rate on call or WhatsApp.",
+    "button": "Get Quote"
+  },
+  "about": {
+    "eyebrow": "About Us",
+    "title": "About King Self Drive: Self Drive Car Rental in Jaipur",
+    "accent": "in Jaipur",
+    "subtitle": "Your Keys, Your Route, Your Day",
+    "text": "Skip the waiting and the fixed schedules. At King Self Drive you pick the car, set the pace and take Rajasthan on your own terms, with clean cars and clear pricing from the first call.",
+    "points": [
+      "Hatchbacks, sedans and SUVs ready at pickup",
+      "Book by call, WhatsApp or online form",
+      "Clear pricing, extra charges explained before you confirm",
+      "Local team you can call or WhatsApp"
+    ],
+    "image": "/images/about/about.webp",
+    "imageAlt": "King Self Drive self drive cars in Jaipur",
+    "stats": [
+      {
+        "value": "100+",
+        "label": "Satisfied Clients"
+      },
+      {
+        "value": "40%",
+        "label": "Client Referrals"
+      }
+    ],
+    "cta": {
+      "label": "About King Self Drive",
+      "href": "https://www.kingselfdrive.com/about.html"
+    }
+  },
+  "categories": {
+    "eyebrow": "Browse by Category",
+    "title": "Self Drive Cars on Rent in Jaipur by Category",
+    "accent": "by Category",
+    "text": "Explore a wide range of well-maintained self-drive cars with flexible rental options, easy booking, and complete freedom to travel at your own pace.",
+    "items": [
+      {
+        "name": "Hatchback",
+        "filter": "Hatchback",
+        "price": "₹2,500",
+        "image": "/images/cars/maruti-swift.webp",
+        "alt": "Hatchback Cars in Jaipur"
+      },
+      {
+        "name": "Sedan",
+        "filter": "Sedan",
+        "price": "₹2,800",
+        "image": "/images/cars/swift-dzire.webp",
+        "alt": "Sedan Cars in Jaipur"
+      },
+      {
+        "name": "SUV",
+        "filter": "SUV",
+        "price": "₹3,000",
+        "image": "/images/cars/hyundai-venue.webp",
+        "alt": "SUV Cars in Jaipur"
+      },
+      {
+        "name": "MUV",
+        "filter": null,
+        "price": "₹8,000",
+        "image": "/images/cars/innova-crysta.webp",
+        "alt": "MUV Cars in Jaipur",
+        "bookCar": "Innova Crysta"
+      }
+    ]
+  },
+  "fleet": {
+    "eyebrow": "Self Drive Rental Cars in Jaipur",
+    "title": "Choose the Right Car for Every Journey",
+    "accent": "Every Journey",
+    "text": "At King Self Drive, we offer clean, well-maintained cars for city drives, weekend trips and long highway journeys across Rajasthan.",
+    "filters": [
+      "All",
+      "Hatchback",
+      "Sedan",
+      "SUV",
+      "Luxury"
+    ],
+    "moreLabel": "View More Cars",
+    "moreHref": "https://www.kingselfdrive.com/fleets.html",
+    "cars": [
+      {
+        "slug": "maruti-swift",
+        "name": "Maruti Swift",
+        "category": "Hatchback",
+        "price": 2500,
+        "seats": 5,
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "image": "/images/cars/maruti-swift.webp",
+        "href": "https://www.kingselfdrive.com/maruti-swift-self-drive-rental-jaipur.html"
+      },
+      {
+        "slug": "swift-dzire",
+        "name": "Swift Dzire",
+        "category": "Sedan",
+        "price": 2800,
+        "seats": 5,
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "image": "/images/cars/swift-dzire.webp",
+        "href": "https://www.kingselfdrive.com/swift-dzire-self-drive-rental-jaipur.html"
+      },
+      {
+        "slug": "maruti-baleno",
+        "name": "Maruti Suzuki Baleno",
+        "category": "Hatchback",
+        "price": 2800,
+        "seats": 5,
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "image": "/images/cars/maruti-baleno.webp",
+        "href": "https://www.kingselfdrive.com/baleno-self-drive-rental-jaipur.html"
+      },
+      {
+        "slug": "toyota-etios-liva",
+        "name": "Toyota Etios Liva",
+        "category": "Hatchback",
+        "price": 3000,
+        "seats": 5,
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "image": "/images/cars/toyota-etios-liva.webp",
+        "href": "https://www.kingselfdrive.com/toyota-etios-liva-self-drive-rental-jaipur.html"
+      },
+      {
+        "slug": "mahindra-thar",
+        "name": "Mahindra Thar",
+        "category": "SUV",
+        "price": 4500,
+        "seats": 4,
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "image": "/images/cars/mahindra-thar.webp",
+        "href": "https://www.kingselfdrive.com/mahindra-thar-self-drive-rental-jaipur.html"
+      },
+      {
+        "slug": "mahindra-scorpio",
+        "name": "Mahindra Scorpio",
+        "category": "SUV",
+        "price": 5500,
+        "seats": 7,
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "image": "/images/cars/mahindra-scorpio.webp",
+        "href": "https://www.kingselfdrive.com/mahindra-scorpio-self-drive-rental-jaipur.html"
+      },
+      {
+        "slug": "mahindra-thar-roxx",
+        "name": "Mahindra Thar Roxx",
+        "category": "SUV",
+        "price": 5500,
+        "seats": 5,
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "image": "/images/cars/mahindra-thar-roxx.webp",
+        "href": "https://www.kingselfdrive.com/mahindra-thar-roxx-self-drive-rental-jaipur.html"
+      },
+      {
+        "slug": "scorpio-n",
+        "name": "Scorpio N",
+        "category": "SUV",
+        "price": 6500,
+        "seats": 7,
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "image": "/images/cars/scorpio-n.webp",
+        "href": "https://www.kingselfdrive.com/mahindra-scorpio-n-self-drive-rental-jaipur.html"
+      },
+      {
+        "slug": "toyota-fortuner",
+        "name": "Toyota Fortuner",
+        "category": "Luxury",
+        "price": 12000,
+        "seats": 7,
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "image": "/images/cars/toyota-fortuner.webp",
+        "href": "https://www.kingselfdrive.com/toyota-fortuner-self-drive-rental-jaipur.html"
+      },
+      {
+        "slug": "mercedes-gla",
+        "name": "Mercedes GLA",
+        "category": "Luxury",
+        "price": 12000,
+        "seats": 5,
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "image": "/images/cars/mercedes-gla.webp",
+        "href": "https://www.kingselfdrive.com/mercedes-gla-self-drive-rental-jaipur.html"
+      },
+      {
+        "slug": "audi-a4",
+        "name": "Audi A4",
+        "category": "Luxury",
+        "price": 15000,
+        "seats": 5,
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "image": "/images/cars/audi-a4.webp",
+        "href": "https://www.kingselfdrive.com/audi-a4-self-drive-rental-jaipur.html"
+      },
+      {
+        "slug": "range-rover-evoque",
+        "name": "Range Rover Evoque",
+        "category": "Luxury",
+        "price": 15000,
+        "seats": 5,
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "image": "/images/cars/range-rover-evoque.webp",
+        "href": "https://www.kingselfdrive.com/range-rover-evoque-self-drive-rental-jaipur.html"
+      }
+    ],
+    "bookingOptions": [
+      "Maruti Swift",
+      "Swift Dzire",
+      "Maruti Suzuki Baleno",
+      "Toyota Etios Liva",
+      "Hyundai Venue",
+      "Mahindra Thar",
+      "Mahindra Scorpio",
+      "Mahindra Thar Roxx",
+      "Scorpio N",
+      "Innova Crysta",
+      "Toyota Fortuner",
+      "Mercedes GLA",
+      "Audi A4",
+      "Range Rover Evoque"
+    ]
+  },
+  "guide": {
+    "eyebrow": "Mansarovar, Jaipur",
+    "title": "Self Drive Car Rental in Jaipur: Rent a Car Without Driver and Travel Your Way",
+    "accent": "Travel Your Way",
+    "toc": [
+      {
+        "id": "guide-overview",
+        "label": "Overview"
+      },
+      {
+        "id": "guide-why",
+        "label": "Why King Self Drive"
+      },
+      {
+        "id": "guide-rates",
+        "label": "Fleet & Rates"
+      },
+      {
+        "id": "guide-terms",
+        "label": "Rental Terms"
+      },
+      {
+        "id": "guide-affordable",
+        "label": "Affordable & Luxury"
+      },
+      {
+        "id": "guide-book",
+        "label": "How to Book"
+      },
+      {
+        "id": "guide-documents",
+        "label": "Documents & Checks"
+      },
+      {
+        "id": "guide-near",
+        "label": "Near Me"
+      },
+      {
+        "id": "guide-trips",
+        "label": "Road Trips"
+      }
+    ],
+    "intro": [
+      "Jaipur is a city you want to explore at your own pace. Amer Fort in the morning, lunch at a highway dhaba, sunset at Nahargarh, and no one telling you it is time to head back. That is what a self drive car rental in Jaipur gives you. You pick the car, you hold the keys, and the day is yours.",
+      "King Self Drive is a local self drive car rental service in Jaipur, based in Mansarovar. We offer hatchbacks, sedans, SUVs, MUVs and luxury cars on rent, and each one is cleaned and checked before it reaches you. Self drive cars on rent start at ₹2,500 a day, and we share the full cost upfront so there are no surprises at handover.",
+      "Tourists often rent a self drive car in Jaipur to cover Amer, Nahargarh and Jaigarh in one day without waiting for cabs. Locals book for weddings, family visits and weekend trips. Both want the same thing: a rental that is simple, honest and ready when promised."
+    ],
+    "glance": {
+      "title": "At a Glance",
+      "items": [
+        {
+          "label": "Based in",
+          "value": "Mansarovar, Jaipur"
+        },
+        {
+          "label": "Starting price",
+          "value": "₹2,500 a day for hatchbacks"
+        },
+        {
+          "label": "Cars",
+          "value": "Hatchback, sedan, SUV, MUV and luxury"
+        },
+        {
+          "label": "Rental plans",
+          "value": "Daily, weekend or weekly"
+        },
+        {
+          "label": "Booking",
+          "value": "Phone, WhatsApp or online form"
+        }
+      ]
+    },
+    "why": {
+      "title": "Why Choose King Self Drive for Car Rental in Jaipur?",
+      "text": "Anyone can list cars online. What matters is the experience when you book. Here is what we focus on.",
+      "items": [
+        {
+          "icon": "tag",
+          "title": "Clear Pricing",
+          "text": "Daily rates for each car are listed on the site. Deposit and extra charges are explained before you confirm, not after."
+        },
+        {
+          "icon": "sparkle",
+          "title": "Clean, Checked Cars",
+          "text": "Each car is cleaned, inspected and serviced regularly, so you can trust it on a 400 km highway drive."
+        },
+        {
+          "icon": "wallet",
+          "title": "Cars for Every Budget",
+          "text": "Start with a Maruti Swift for city use or go up to a Toyota Fortuner for a family road trip."
+        },
+        {
+          "icon": "calendar",
+          "title": "Flexible Duration",
+          "text": "Need a car for a day, a weekend or two weeks? Tell us your dates and we will match a plan to them."
+        },
+        {
+          "icon": "bolt",
+          "title": "Quick Booking",
+          "text": "Call, message on WhatsApp or fill the form. We confirm availability and the exact rate before you pay anything."
+        },
+        {
+          "icon": "pin",
+          "title": "Local Support",
+          "text": "We are a Jaipur team, not a call centre. If something comes up on your trip, you speak to someone who knows the roads."
+        }
+      ]
+    },
+    "rates": {
+      "title": "Self Drive Cars for Daily Rent in Jaipur: Fleet and Starting Rates",
+      "text": "Picking the right car saves money and stress. A hatchback is enough for city errands, but four adults with luggage heading to Udaipur will be happier in a sedan or SUV. The table below shows self drive car rental rates in Jaipur by category, and every car has its own page with details.",
+      "columns": [
+        "Category",
+        "Popular Cars",
+        "Starting Rate",
+        "Best For"
+      ],
+      "rows": [
+        {
+          "category": "Hatchback",
+          "cars": "Maruti Swift, Baleno, Toyota Etios Liva",
+          "rate": "₹2,500 a day",
+          "bestFor": "City drives, couples, small groups"
+        },
+        {
+          "category": "Sedan",
+          "cars": "Swift Dzire",
+          "rate": "₹2,800 a day",
+          "bestFor": "Airport runs, longer drives, more boot space"
+        },
+        {
+          "category": "Compact SUV",
+          "cars": "Hyundai Venue",
+          "rate": "₹3,000 a day",
+          "bestFor": "Families, mixed city and highway use"
+        },
+        {
+          "category": "Off-road SUV",
+          "cars": "Mahindra Thar, Thar Roxx",
+          "rate": "₹4,500 a day",
+          "bestFor": "Weekend trips, desert routes, fun drives"
+        },
+        {
+          "category": "Family SUV",
+          "cars": "Scorpio, Scorpio N",
+          "rate": "₹5,500 a day",
+          "bestFor": "Seven seater trips with luggage"
+        },
+        {
+          "category": "MUV",
+          "cars": "Innova Crysta",
+          "rate": "₹8,000 a day",
+          "bestFor": "Large families, wedding guests"
+        },
+        {
+          "category": "Premium and Luxury",
+          "cars": "Fortuner, Mercedes GLA, Audi A4, Range Rover Evoque",
+          "rate": "₹12,000 a day",
+          "bestFor": "Weddings, business visits, special occasions"
+        }
+      ],
+      "note": [
+        {
+          "text": "Rates shown are starting prices. Final cost depends on the car, season, trip length and availability, so confirm on call or WhatsApp. See the "
+        },
+        {
+          "text": "full fleet",
+          "href": "https://www.kingselfdrive.com/fleets.html"
+        },
+        {
+          "text": " for every model."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Rental Terms at a Glance",
+      "items": [
+        {
+          "label": "Kilometre limit",
+          "value": "250 km per day, with extra kilometres charged at ₹10 per km for hatchbacks and sedans"
+        },
+        {
+          "label": "Security deposit",
+          "value": "from ₹5,000 for hatchbacks and sedans, higher for SUVs and luxury cars, refunded within 2 working days of return"
+        },
+        {
+          "label": "Fuel policy",
+          "value": "pick up and return the car with the same fuel level"
+        },
+        {
+          "label": "Tolls and parking",
+          "value": "paid by the renter"
+        },
+        {
+          "label": "Mahindra Thar",
+          "value": "₹4,500 a day with 250 km included"
+        }
+      ]
+    },
+    "affordable": {
+      "title": "Affordable Self Drive Car Rental in Jaipur",
+      "paragraphs": [
+        "If you want an affordable self drive car rental in Jaipur, start with the Maruti Swift at ₹2,500 a day or the Swift Dzire at ₹2,800 a day. Both are easy to drive in traffic and economical on fuel.",
+        "Longer rentals usually work out cheaper per day, so ask about weekend and weekly plans. Fuel and tolls are paid by the renter, and we explain the rest of the charges before you confirm."
+      ],
+      "tips": [
+        "Choose a hatchback or sedan for city and short trips",
+        "Book for a full day instead of several short rentals",
+        "Ask for weekend and weekly plans",
+        "Confirm the kilometre limit before an outstation trip"
+      ]
+    },
+    "withoutDriver": {
+      "title": "Rent a Car in Jaipur Without Driver: Who Can Book",
+      "paragraphs": [
+        "A car rental in Jaipur without driver means you collect the car, drive it yourself and return it at the end of your plan. It is the same service as self drive rental. We do not provide chauffeurs.",
+        "Any adult with a valid driving licence and a government ID can apply to book. Minimum age and driving experience rules are confirmed at the time of booking. If you want a car with a driver, a local cab service is the better fit."
+      ]
+    },
+    "luxury": {
+      "title": "Self Drive Luxury Car Rental in Jaipur",
+      "paragraphs": [
+        "For weddings, business visits and special occasions, you can rent a premium car and drive it yourself. Our luxury self drive cars in Jaipur include the Toyota Fortuner, Mercedes GLA, Audi A4 and Range Rover Evoque, with rates starting at ₹12,000 a day.",
+        "These cars are in demand during the wedding season and festivals, so book early. Deposit and documents depend on the car, and we explain both before you confirm."
+      ]
+    },
+    "howToBook": {
+      "title": "How to Book a Self Drive Car in Jaipur",
+      "text": "The process is short. If your documents are ready, you can usually finish self drive car booking in Jaipur in one phone call.",
+      "steps": [
+        {
+          "title": "Choose Your Car",
+          "text": "Browse the fleet page and pick a car that fits your group and route."
+        },
+        {
+          "title": "Share Your Dates",
+          "text": "Send pickup date, return date and pickup point by call, WhatsApp or the booking form."
+        },
+        {
+          "title": "Confirm and Verify",
+          "text": "We confirm the rate and deposit, then verify your documents."
+        },
+        {
+          "title": "Inspect and Drive",
+          "text": "Walk around the car with us, note any marks, check fuel and start your trip."
+        }
+      ]
+    },
+    "documents": {
+      "title": "Documents Usually Needed",
+      "items": [
+        "A valid driving licence (original)",
+        "A government ID such as Aadhaar card",
+        "Address proof, if the ID does not show your current address",
+        "Foreign visitors: passport and an international driving permit along with the home licence"
+      ],
+      "note": [
+        {
+          "text": "Deposit amounts vary by car. Read our "
+        },
+        {
+          "text": "security deposit policy",
+          "href": "https://www.kingselfdrive.com/security-deposit-policy.html"
+        },
+        {
+          "text": " and "
+        },
+        {
+          "text": "cancellation policy",
+          "href": "https://www.kingselfdrive.com/cancellation-policy.html"
+        },
+        {
+          "text": " anytime."
+        }
+      ]
+    },
+    "beforeDrive": {
+      "title": "Before You Drive Away",
+      "items": [
+        "Take photos or a short video of the car from all sides",
+        "Check tyres, lights, wipers and the spare wheel",
+        "Confirm the fuel level and the fuel policy",
+        "Ask about the kilometre limit for outstation trips",
+        "Save our number so you can reach us on the road"
+      ]
+    },
+    "nearMe": {
+      "title": "Self Drive Car Rental Near Me in Jaipur",
+      "text": "Looking for a self drive car rental near you? Our office is at PN 04, Near Sky Heaven, High Tension Rd, Amrit Nagar, Mansarovar, Jaipur 302020. We regularly serve customers from Mansarovar, Vaishali Nagar, Malviya Nagar, C-Scheme, Jagatpura, Sodala and the Jaipur airport area. Share your pickup point when you call or message us, and we will tell you what is possible.",
+      "areas": [
+        "Mansarovar",
+        "Vaishali Nagar",
+        "Malviya Nagar",
+        "C-Scheme",
+        "Jagatpura",
+        "Sodala",
+        "Jaipur Airport"
+      ],
+      "cta": "Call 93505 04747 or message us on WhatsApp to check availability today."
+    },
+    "roadTrips": {
+      "title": "Best Road Trips from Jaipur by Self Drive Car",
+      "text": "One big reason to rent a self drive car in Jaipur is the map around it. Rajasthan's highways are good, and many of the best places are within a day's drive. Distances are approximate.",
+      "trips": [
+        {
+          "place": "Sariska",
+          "distance": "110 km",
+          "text": "A short weekend escape with family."
+        },
+        {
+          "place": "Ajmer and Pushkar",
+          "distance": "135 to 145 km",
+          "text": "An easy day trip on NH48, good for a sedan."
+        },
+        {
+          "place": "Ranthambore",
+          "distance": "180 km",
+          "text": "Tiger safari country, plan an overnight stay."
+        },
+        {
+          "place": "Agra",
+          "distance": "240 km",
+          "text": "Taj Mahal and Fatehpur Sikri, a long day or overnight."
+        },
+        {
+          "place": "Delhi",
+          "distance": "280 km",
+          "text": "A comfortable expressway run for a sedan or SUV."
+        },
+        {
+          "place": "Jodhpur",
+          "distance": "340 km",
+          "text": "The blue city and Mehrangarh Fort, best over two days."
+        },
+        {
+          "place": "Udaipur",
+          "distance": "395 km",
+          "text": "Lakes and palaces, a scenic drive that suits an SUV."
+        },
+        {
+          "place": "Jaisalmer",
+          "distance": "560 km",
+          "text": "A proper desert trip. A Thar or Scorpio N suits it."
+        }
+      ],
+      "note": [
+        {
+          "text": "Not sure whether to drive or take a taxi? Our "
+        },
+        {
+          "text": "self drive vs cab in Jaipur",
+          "href": "https://www.kingselfdrive.com/self-drive-car-rental-vs-cab-in-jaipur.html"
+        },
+        {
+          "text": " comparison breaks down the costs, and first timers can read "
+        },
+        {
+          "text": "how to rent a self drive car for the first time",
+          "href": "https://www.kingselfdrive.com/first-time-renting-a-self-drive-car-in-jaipur.html"
+        },
+        {
+          "text": ". More ideas are on our "
+        },
+        {
+          "text": "travel blog",
+          "href": "https://www.kingselfdrive.com/blog.html"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    "chooseCompany": {
+      "title": "How to Choose the Best Self Drive Car Rental Company in Jaipur",
+      "paragraphs": [
+        "People rent from us for different reasons. Residents of Mansarovar and nearby areas book when their own car is in the workshop or guests arrive. Tourists choose self drive cars to see the city and nearby forts without depending on cabs. Families attending weddings pick a car that fits everyone comfortably.",
+        "When comparing self drive car rental companies in Jaipur, look at three things: transparent pricing, a clean and well-maintained car, and support that answers when you call. We focus on all three so you can decide with confidence."
+      ]
+    },
+    "readyCta": {
+      "title": "Ready to Book Your Self Drive Car in Jaipur?",
+      "text": "Share your dates and we will confirm availability and the exact rate."
+    }
+  },
+  "promo": {
+    "eyebrow": "King Self Drive",
+    "title": "Drive Your Way,",
+    "highlight": "Your Freedom.",
+    "text": "Choose your car, set your destination, and enjoy the freedom to travel on your own terms. Reliable self-drive cars for city rides, weekend escapes, and unforgettable road trips.",
+    "categories": [
+      {
+        "name": "Hatchback",
+        "cars": "Swift, Etios Liva",
+        "filter": "Hatchback"
+      },
+      {
+        "name": "Sedan",
+        "cars": "Swift Dzire & Comfortable Sedans",
+        "filter": "Sedan"
+      },
+      {
+        "name": "SUV",
+        "cars": "Hyundai Venue, Scorpio, Thar",
+        "filter": "SUV"
+      },
+      {
+        "name": "Premium & Luxury",
+        "cars": "Fortuner, Mercedes GLA, Audi A4",
+        "filter": "Luxury"
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "Why Choose King Self Drive?",
+    "title": "Your Trusted Travel Partner for Every Journey",
+    "accent": "Travel Partner",
+    "text": "At King Self Drive, we are committed to providing safe, comfortable, and affordable travel experiences.",
+    "items": [
+      {
+        "icon": "bolt",
+        "title": "Quick & Easy Booking",
+        "text": "Reserve your preferred self-drive car online or by phone within minutes."
+      },
+      {
+        "icon": "shield",
+        "title": "Premium & Well-Maintained Fleet",
+        "text": "Every car is cleaned, serviced regularly and checked before handover."
+      },
+      {
+        "icon": "calendar",
+        "title": "Flexible Self Drive Rentals",
+        "text": "Rent a car for a full day, a weekend, a week, or an extended vacation."
+      },
+      {
+        "icon": "check",
+        "title": "Inspected Fleet",
+        "text": "Every car is inspected before handover, so it is ready for the road when you collect it."
+      }
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Reviews",
+    "title": "What Our Customers Say",
+    "accent": "Customers Say",
+    "text": "Rated 5.0 on Google by our customers in Jaipur.",
+    "rating": "5.0",
+    "items": [
+      {
+        "name": "Hargian Jakhar",
+        "initials": "HJ",
+        "source": "Google Review",
+        "text": "I rented a hatchback (Swift) for a weekend outstation trip, and the entire experience was seamless. Booking was done through the phone instantly and the car was clean, well-maintained, and ready on time. Doorstep pickup and drop made it exceptionally convenient. No hidden fees or last-minute surprises at the end of the trip."
+      },
+      {
+        "name": "Mukesh Jangra",
+        "initials": "MJ",
+        "source": "Google Review",
+        "text": "I booked a mid size SUV from King Self Drive, recommended to me by my friend, and never imagined such a smooth and hassle free experience. Highly recommended for a wonderful experience and freedom in an unknown city."
+      },
+      {
+        "name": "Lucky Balai",
+        "initials": "LB",
+        "source": "Google Review",
+        "text": "10/10 Self-Drive Experience! Super smooth booking, pristine car condition, and excellent customer service from start to finish."
+      },
+      {
+        "name": "Vikas Saharan",
+        "initials": "VS",
+        "source": "Google Review",
+        "text": "I have worked with them 3-4 times, my experience was very good, the service is excellent and their behavior is also very good, 10 stars from my side."
+      },
+      {
+        "name": "Rajveer Singh Bankawat",
+        "initials": "RB",
+        "source": "Google Review",
+        "text": "Great service. I love their car. Maintained and well clean."
+      },
+      {
+        "name": "Harish Nehra",
+        "initials": "HN",
+        "source": "Google Review",
+        "text": "Best car service in Jaipur. Thanks for giving me best car."
+      },
+      {
+        "name": "Inda Rajveer",
+        "initials": "IR",
+        "source": "Google Review",
+        "text": "Clean and maintained car."
+      }
+    ]
+  },
+  "booking": {
+    "eyebrow": "Book Your Ride",
+    "title": "Your Journey, Your Way",
+    "accent": "Your Way",
+    "text": "Book a well-maintained self-drive car with flexible rental options, transparent pricing, and reliable customer support for a smooth journey.",
+    "formTitle": "Book Your Self Drive Car in Jaipur",
+    "formText": "Fill in your details and we will get back to you shortly.",
+    "button": "Send Enquiry",
+    "stats": [
+      {
+        "value": "100+",
+        "title": "Happy Clients",
+        "text": "Customers across Jaipur trust us for comfortable self-drive rentals."
+      },
+      {
+        "value": "3",
+        "title": "Easy Ways to Book",
+        "text": "Book by phone call, WhatsApp or the online form, then collect your car and drive."
+      },
+      {
+        "value": "5",
+        "title": "Car Categories",
+        "text": "Hatchback, sedan, SUV, MUV and luxury cars, all cleaned and checked before handover."
+      },
+      {
+        "value": "Local",
+        "title": "Jaipur Based Team",
+        "text": "Our office is in Mansarovar, so help is a call or WhatsApp message away."
+      }
+    ]
+  },
+  "blogs": {
+    "eyebrow": "Travel Tips & Updates",
+    "title": "Latest Travel Blogs",
+    "accent": "Travel Blogs",
+    "text": "Explore travel tips, destination ideas, road trip routes, and the latest updates from King Self Drive.",
+    "allHref": "https://www.kingselfdrive.com/blog.html",
+    "posts": [
+      {
+        "title": "First-Time Self-Drive Car Rental in Jaipur",
+        "date": "17 Aug 2026",
+        "excerpt": "New to self-drive rentals in Jaipur? Get tips on documents, pricing, inspection checks & routes before booking your first car with King Self Drive.",
+        "image": "/images/blog/first-time-self-drive.webp",
+        "alt": "First time self drive car rental in Jaipur, documents and checks",
+        "href": "https://www.kingselfdrive.com/first-time-renting-a-self-drive-car-in-jaipur.html"
+      },
+      {
+        "title": "Self-Drive Car Rental vs Cab in Jaipur: Which Saves More?",
+        "date": "15 Aug 2026",
+        "excerpt": "Comparing self-drive car rental and cab booking costs in Jaipur? See which saves more for sightseeing, outstation trips & multi-stop days with King Self Drive.",
+        "image": "/images/blog/self-drive-vs-cab.webp",
+        "alt": "Self drive car rental vs cab in Jaipur cost comparison",
+        "href": "https://www.kingselfdrive.com/self-drive-car-rental-vs-cab-in-jaipur.html"
+      },
+      {
+        "title": "Must Visit Tourist Attractions in Rajasthan",
+        "date": "13 Aug 2026",
+        "excerpt": "From Jaipur to Jaisalmer, explore the rich heritage and breathtaking beauty of Rajasthan.",
+        "image": "/images/blog/rajasthan-tourist-places.webp",
+        "alt": "Best self drive car in Jaipur for Rajasthan tourist places",
+        "href": "https://www.kingselfdrive.com/best-Self-drive-car-in-jaipur.html"
+      }
+    ]
+  },
+  "brands": {
+    "eyebrow": "Car Brands",
+    "title": "Drive Your Favorite Brand",
+    "accent": "Favorite Brand",
+    "text": "From budget-friendly to premium luxury, we have them all",
+    "items": [
+      {
+        "name": "Mercedes-Benz",
+        "logo": "/images/brands/mercedes-benz.png"
+      },
+      {
+        "name": "Suzuki",
+        "logo": "/images/brands/suzuki.png"
+      },
+      {
+        "name": "Audi",
+        "logo": "/images/brands/audi.png"
+      },
+      {
+        "name": "Kia",
+        "logo": "/images/brands/kia.png"
+      },
+      {
+        "name": "Mahindra",
+        "logo": "/images/brands/mahindra.png"
+      },
+      {
+        "name": "Honda",
+        "logo": "/images/brands/honda.png"
+      },
+      {
+        "name": "Hyundai",
+        "logo": "/images/brands/hyundai.png"
+      },
+      {
+        "name": "Tata",
+        "logo": "/images/brands/tata.png"
+      },
+      {
+        "name": "Toyota",
+        "logo": "/images/brands/toyota.png"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Frequently Asked Questions",
+    "title": "Your Questions About Renting a Self Drive Car",
+    "accent": "Self Drive Car",
+    "items": [
+      {
+        "q": "Which is the best self drive car rental in Jaipur?",
+        "a": "King Self Drive is a Mansarovar based self drive car rental in Jaipur with cars from ₹2,500 a day, clear pricing and a local team that answers calls and WhatsApp messages. Compare the fleet and rates before you decide."
+      },
+      {
+        "q": "What is the daily rent of a self drive car in Jaipur?",
+        "a": "Affordable options start at ₹2,500 a day for hatchbacks like the Swift, ₹2,800 for sedans and ₹3,000 for SUVs. Premium cars cost more. Rates change with season, trip length and availability, so confirm before booking. See the full fleet for every rate."
+      },
+      {
+        "q": "What documents are needed to rent a self drive car in Jaipur?",
+        "a": "You usually need an original driving licence and a government ID such as Aadhaar. Foreign visitors should carry a passport and an international driving permit. Our team confirms the exact list when you book."
+      },
+      {
+        "q": "Which rental plans are available?",
+        "a": "You can rent by the day, for a weekend or for a week. The kilometre limit is set per day. For a longer plan or a different duration, tell us your dates and we will confirm the rate."
+      },
+      {
+        "q": "Which self drive car in Jaipur is best for a family trip?",
+        "a": "For four or five people, a Swift Dzire or Hyundai Venue is comfortable. For seven people with luggage, pick a Scorpio N or Innova Crysta."
+      },
+      {
+        "q": "Is self driving car rental the same as self drive car hire?",
+        "a": "People search for self driving car rental when they mean self drive car hire. You drive the car yourself. These are regular cars, not autonomous vehicles."
+      },
+      {
+        "q": "Can I hire a car in Jaipur without a driver?",
+        "a": "Yes. All our cars are self drive, so you collect the car and drive it yourself. We do not provide drivers. Bring a valid driving licence and a government ID."
+      },
+      {
+        "q": "Can I book a rental car from Jaipur to Delhi, Agra or Udaipur?",
+        "a": "Yes, outstation trips are common. Share your route while booking so we can confirm the kilometre limit and any conditions. Need ideas? Read our travel blog."
+      },
+      {
+        "q": "What is the security deposit for self drive cars for rent in Jaipur?",
+        "a": "The deposit depends on the car you choose. We tell you the amount before you confirm, and our security deposit policy explains how it is handled."
+      },
+      {
+        "q": "Is a self drive car cheaper than a cab in Jaipur?",
+        "a": "Often yes for multi stop days, groups and trips of several days, because you pay per day and not per ride. For a single short drop, a cab can cost less. The self drive vs cab comparison on our blog explains it."
+      },
+      {
+        "q": "How do I rent a self drive car from King Self Drive?",
+        "a": "Call 93505 04747, message us on WhatsApp or fill the booking form on this page. Send your dates, car choice and pickup point, and we will confirm availability."
+      },
+      {
+        "q": "Who pays for fuel and tolls on a Jaipur car rental?",
+        "a": "Fuel, tolls and parking are paid by the renter. Pick up and return the car with the same fuel level, and confirm the details at handover."
+      },
+      {
+        "q": "What if I need to cancel or change my booking?",
+        "a": "Cancellation terms are on our cancellation policy page. If your plans change, contact us as early as you can and we will help."
+      },
+      {
+        "q": "Do you have luxury self drive cars in Jaipur?",
+        "a": "Yes. You can rent a Toyota Fortuner, Mercedes GLA, Audi A4 or Range Rover Evoque from ₹12,000 a day. They are popular for weddings and business visits, so book early in the season."
+      }
+    ]
+  },
+  "footer": {
+    "about": "King Self Drive offers reliable, affordable, and hassle-free self drive car rental in Jaipur. Choose from our well-maintained fleet and enjoy the freedom to travel your way with comfort, safety, and complete flexibility.",
+    "quickLinks": [
+      {
+        "label": "Home",
+        "href": "#top"
+      },
+      {
+        "label": "About Us",
+        "href": "#about"
+      },
+      {
+        "label": "Explore Fleets",
+        "href": "#fleet"
+      },
+      {
+        "label": "Why Trust Us",
+        "href": "#why"
+      },
+      {
+        "label": "FAQ",
+        "href": "#faq"
+      },
+      {
+        "label": "Blogs",
+        "href": "#blogs"
+      },
+      {
+        "label": "Contact Us",
+        "href": "#booking"
+      }
+    ],
+    "fleets": [
+      {
+        "label": "Maruti Swift",
+        "href": "https://www.kingselfdrive.com/maruti-swift-self-drive-rental-jaipur.html"
+      },
+      {
+        "label": "Swift Dzire",
+        "href": "https://www.kingselfdrive.com/swift-dzire-self-drive-rental-jaipur.html"
+      },
+      {
+        "label": "Maruti Suzuki Baleno",
+        "href": "https://www.kingselfdrive.com/baleno-self-drive-rental-jaipur.html"
+      },
+      {
+        "label": "Toyota Etios Liva",
+        "href": "https://www.kingselfdrive.com/toyota-etios-liva-self-drive-rental-jaipur.html"
+      },
+      {
+        "label": "Hyundai Venue",
+        "href": "https://www.kingselfdrive.com/hyundai-venue-self-drive-rental-jaipur.html"
+      },
+      {
+        "label": "Honda City",
+        "href": "https://www.kingselfdrive.com/honda-city-self-drive-rental-jaipur.html"
+      },
+      {
+        "label": "Maruti Suzuki Fronx",
+        "href": "https://www.kingselfdrive.com/maruti-fronx-self-drive-rental-jaipur.html"
+      },
+      {
+        "label": "Hyundai I20",
+        "href": "https://www.kingselfdrive.com/hyundai-i20-self-drive-rental-jaipur.html"
+      },
+      {
+        "label": "Maruti Suzuki Brezza",
+        "href": "https://www.kingselfdrive.com/maruti-suzuki-brezza-self-drive-rental-jaipur.html"
+      },
+      {
+        "label": "Kia Seltos",
+        "href": "https://www.kingselfdrive.com/kia-seltos-self-drive-rental-jaipur.html"
+      },
+      {
+        "label": "Ford EcoSport",
+        "href": "https://www.kingselfdrive.com/ford-ecosport-self-drive-rental-jaipur.html"
+      },
+      {
+        "label": "Hyundai Verna",
+        "href": "https://www.kingselfdrive.com/hyundai-verna-self-drive-rental-jaipur.html"
+      }
+    ],
+    "moreFleets": [
+      {
+        "label": "Hyundai Creta",
+        "href": "https://www.kingselfdrive.com/hyundai-creta-self-drive-rental-jaipur.html"
+      },
+      {
+        "label": "Tata Harrier",
+        "href": "https://www.kingselfdrive.com/tata-harrier-self-drive-rental-jaipur.html"
+      },
+      {
+        "label": "Mahindra Thar",
+        "href": "https://www.kingselfdrive.com/mahindra-thar-self-drive-rental-jaipur.html"
+      },
+      {
+        "label": "Mahindra Scorpio",
+        "href": "https://www.kingselfdrive.com/mahindra-scorpio-self-drive-rental-jaipur.html"
+      },
+      {
+        "label": "Mahindra Thar Roxx",
+        "href": "https://www.kingselfdrive.com/mahindra-thar-roxx-self-drive-rental-jaipur.html"
+      },
+      {
+        "label": "Scorpio N",
+        "href": "https://www.kingselfdrive.com/mahindra-scorpio-n-self-drive-rental-jaipur.html"
+      },
+      {
+        "label": "Innova Crysta",
+        "href": "https://www.kingselfdrive.com/toyota-innova-crysta-self-drive-rental-jaipur.html"
+      },
+      {
+        "label": "Toyota Fortuner",
+        "href": "https://www.kingselfdrive.com/toyota-fortuner-self-drive-rental-jaipur.html"
+      },
+      {
+        "label": "Mercedes GLA",
+        "href": "https://www.kingselfdrive.com/mercedes-gla-self-drive-rental-jaipur.html"
+      },
+      {
+        "label": "Audi A4",
+        "href": "https://www.kingselfdrive.com/audi-a4-self-drive-rental-jaipur.html"
+      },
+      {
+        "label": "Range Rover Evoque",
+        "href": "https://www.kingselfdrive.com/range-rover-evoque-self-drive-rental-jaipur.html"
+      }
+    ],
+    "policies": [
+      {
+        "label": "Terms & Conditions",
+        "href": "https://www.kingselfdrive.com/term-condition.html"
+      },
+      {
+        "label": "Security Deposit Policy",
+        "href": "https://www.kingselfdrive.com/security-deposit-policy.html"
+      },
+      {
+        "label": "Privacy Policy",
+        "href": "https://www.kingselfdrive.com/privacy-policy.html"
+      },
+      {
+        "label": "Cancellation Policy",
+        "href": "https://www.kingselfdrive.com/cancellation-policy.html"
+      }
+    ],
+    "copyright": "© 2026 King Self Drive. All Rights Reserved."
+  },
+  "ui": {
+    "whatsappGreeting": "Hello King Self Drive, I want to rent a self drive car in Jaipur.",
+    "whatsappCarMessage": "Hello King Self Drive, I want to book the {car} ({price}/day). Is it available?",
+    "callLabel": "Call anytime",
+    "whatsappLabel": "WhatsApp Us",
+    "bookNow": "Book Now",
+    "bookOnline": "Book Online",
+    "viewCars": "View cars",
+    "perDay": "per day",
+    "aboutBadge": {
+      "title": "Self drive only",
+      "text": "You hold the keys"
+    },
+    "aboutCallLabel": "Need help? Call us",
+    "fleetNote": "Fuel, tolls & parking extra. Deposit explained before you confirm.",
+    "luxuryCta": "Book a Luxury Car",
+    "nearMeDirections": "Directions",
+    "featureStats": [
+      {
+        "value": "5.0",
+        "label": "Google Rating"
+      },
+      {
+        "value": "₹2,500",
+        "label": "Starting / day"
+      }
+    ],
+    "faqHelp": {
+      "title": "Still have a question?",
+      "text": "Talk to our Jaipur team. We answer calls and WhatsApp messages quickly."
+    },
+    "footerCta": {
+      "title": "Ready to drive like a king?",
+      "accent": "like a king?",
+      "text": "Self drive cars from ₹2,500 a day in Jaipur. Book in minutes."
+    },
+    "modal": {
+      "eyebrow": "Book Your Ride",
+      "title": "Book Online",
+      "text": "Fill in your details and we will get back to you shortly.",
+      "faster": "Faster on a call?"
+    },
+    "formSuccess": {
+      "title": "Enquiry ready on WhatsApp",
+      "text": "Send the message in WhatsApp and our Jaipur team will confirm availability and the exact rate. Prefer to talk?",
+      "again": "New enquiry"
+    },
+    "formNote": "No payment needed to enquire.",
+    "quoteSent": "Opened WhatsApp, send the message to get your quote",
+    "blogsAll": "View All Blogs",
+    "readMore": "Read More",
+    "footerHeadings": {
+      "quick": "Quick Links",
+      "fleets": "Our Fleets",
+      "more": "More Fleets",
+      "contact": "Contact Us"
+    },
+    "showAllCars": "Show all {count} cars"
+  }
+}

@@ -1,0 +1,261 @@
+@import "tailwindcss";
+
+/* ---------------------------------------------------------------
+   Design tokens — King Self Drive (navy + royal gold from the logo)
+   Editorial look: warm paper background, inset rounded panels,
+   grotesk display headlines with a serif-italic accent phrase.
+---------------------------------------------------------------- */
+@theme {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-bricolage), var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-instrument), ui-serif, Georgia, "Times New Roman", serif;
+
+  --color-navy-950: #00112b;
+  --color-navy-900: #011e48;
+  --color-navy-800: #0a2b5e;
+  --color-navy-700: #153a77;
+  --color-navy-600: #234f97;
+  --color-navy-200: #c9d5ea;
+  --color-navy-100: #e4eaf5;
+  --color-navy-50: #f3f6fb;
+
+  --color-gold-300: #ffd76a;
+  --color-gold-400: #ffc72e;
+  --color-gold-500: #f5b000;
+  --color-gold-600: #d69600;
+  --color-gold-700: #8a5f00;
+  --color-gold-50: #fff8e6;
+
+  --color-paper: #f6f4ef;
+  --color-sand: #ece8df;
+  --color-ink: #0b1220;
+  --color-muted: #586174;
+  --color-line: #e4e0d6;
+  --color-wa: #25d366;
+  --color-wa-dark: #128c4b;
+
+  --shadow-soft: 0 1px 2px rgb(1 30 72 / 0.04), 0 12px 32px -16px rgb(1 30 72 / 0.18);
+  --shadow-lift: 0 2px 6px rgb(1 30 72 / 0.05), 0 30px 60px -24px rgb(1 30 72 / 0.35);
+
+  --ease-snappy: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --animate-marquee: marquee 40s linear infinite;
+  --animate-pulse-ring: pulse-ring 2.2s ease-out infinite;
+
+  @keyframes marquee {
+    to { transform: translateX(-50%); }
+  }
+  @keyframes pulse-ring {
+    0% { transform: scale(0.9); opacity: 0.9; }
+    100% { transform: scale(1.5); opacity: 0; }
+  }
+}
+
+@keyframes hero-progress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@keyframes modal-in {
+  from { opacity: 0; transform: translateY(16px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+
+/* ---------------------------------------------------------------
+   Base
+---------------------------------------------------------------- */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 104px;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: var(--color-gold-400);
+    color: var(--color-navy-950);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-gold-500);
+    outline-offset: 2px;
+  }
+  button,
+  summary,
+  select {
+    cursor: pointer;
+  }
+  input[type="date"]::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    opacity: 0.6;
+  }
+}
+
+/* ---------------------------------------------------------------
+   Layout
+---------------------------------------------------------------- */
+@utility container-x {
+  @apply mx-auto w-full max-w-[86rem] px-5 sm:px-8 lg:px-10;
+}
+/* Full-width rounded block inset from the viewport edges (hero, fleet, dark bands). */
+@utility panel {
+  @apply mx-auto w-[calc(100%-1rem)] max-w-[120rem] rounded-[1.75rem] sm:w-[calc(100%-1.5rem)] sm:rounded-[2.5rem];
+}
+@utility section-y {
+  @apply py-20 sm:py-24 lg:py-28;
+}
+
+/* ---------------------------------------------------------------
+   Type
+---------------------------------------------------------------- */
+@utility eyebrow {
+  @apply inline-flex items-center gap-2.5 text-xs font-bold tracking-[0.18em] text-navy-900/70 uppercase;
+  &::before {
+    content: "";
+    flex: none;
+    width: 0.4rem;
+    height: 0.4rem;
+    border-radius: 9999px;
+    background: var(--color-gold-500);
+  }
+}
+@utility eyebrow-dark {
+  @apply inline-flex items-center gap-2.5 text-xs font-bold tracking-[0.18em] text-white/70 uppercase;
+  &::before {
+    content: "";
+    flex: none;
+    width: 0.4rem;
+    height: 0.4rem;
+    border-radius: 9999px;
+    background: var(--color-gold-400);
+  }
+}
+@utility h2 {
+  @apply font-display text-[2.5rem] leading-[1.02] font-semibold tracking-[-0.035em] text-balance text-navy-950 sm:text-5xl lg:text-6xl;
+}
+@utility h3 {
+  @apply font-display text-2xl leading-[1.1] font-semibold tracking-[-0.025em] text-balance text-navy-950 sm:text-[2rem];
+}
+/* The serif-italic phrase inside a headline. */
+@utility accent {
+  @apply font-serif font-normal tracking-[-0.01em] italic;
+  font-size: 1.06em;
+}
+@utility lead {
+  @apply text-base leading-relaxed text-muted sm:text-lg;
+}
+
+/* ---------------------------------------------------------------
+   Buttons — put <span class="btn-arrow"> last for the arrow badge.
+---------------------------------------------------------------- */
+@utility btn {
+  @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 text-[15px] font-semibold whitespace-nowrap transition duration-300 ease-out select-none active:scale-[0.98] disabled:pointer-events-none disabled:opacity-60;
+}
+@utility btn-gold {
+  @apply btn bg-gold-500 text-navy-950 hover:bg-gold-400;
+  & > .btn-arrow {
+    background: var(--color-navy-950);
+    color: var(--color-gold-300);
+  }
+}
+@utility btn-navy {
+  @apply btn bg-navy-950 text-white hover:bg-navy-800;
+  & > .btn-arrow {
+    background: var(--color-gold-500);
+    color: var(--color-navy-950);
+  }
+}
+@utility btn-outline {
+  @apply btn bg-white text-navy-950 ring-1 ring-navy-950/12 ring-inset hover:ring-navy-950/35;
+  & > .btn-arrow {
+    background: var(--color-navy-950);
+    color: #fff;
+  }
+}
+@utility btn-ghost-light {
+  @apply btn bg-white/10 text-white ring-1 ring-white/25 backdrop-blur-md ring-inset hover:bg-white/20;
+  & > .btn-arrow {
+    background: #fff;
+    color: var(--color-navy-950);
+  }
+}
+@utility btn-wa {
+  @apply btn bg-wa text-navy-950 hover:brightness-105;
+}
+@utility btn-arrow {
+  @apply -mr-3.5 ml-0.5 grid size-8 shrink-0 place-items-center rounded-full transition-transform duration-300 ease-out;
+  :where(a, button):hover > & {
+    transform: rotate(-45deg);
+  }
+}
+/* Round icon-only button. */
+@utility icon-btn {
+  @apply grid size-11 shrink-0 place-items-center rounded-full transition duration-300 ease-out;
+}
+
+/* ---------------------------------------------------------------
+   Forms
+---------------------------------------------------------------- */
+@utility field-label {
+  @apply mb-1.5 block text-[13px] font-semibold text-navy-900;
+}
+@utility field {
+  @apply block min-h-12 w-full rounded-2xl border border-line bg-paper px-4 text-base text-ink transition duration-200 outline-none placeholder:text-muted/70 hover:border-navy-900/20 focus:border-navy-700 focus:bg-white focus:ring-4 focus:ring-navy-700/10 aria-[invalid=true]:border-red-500 aria-[invalid=true]:bg-red-50;
+}
+@utility select-chevron {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23011e48' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right center;
+  background-size: 16px;
+}
+@utility field-select {
+  @apply field select-chevron pr-10;
+  background-position: right 14px center;
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* ---------------------------------------------------------------
+   Scroll reveal — toggled by <Reveal>; content stays visible without JS
+---------------------------------------------------------------- */
+@layer components {
+  .js .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition:
+      opacity 0.8s var(--ease-snappy),
+      transform 0.8s var(--ease-snappy);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+  .js .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .js .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
